@@ -11,6 +11,7 @@ MyHealthApp is a frontend web application that allows users to calculate their B
 - HTML5
 - CSS5
 - JavaScript (Vanilla JS)
+- BootStrap
 - LocalStorage (for user history)
 
 ## How It Works
