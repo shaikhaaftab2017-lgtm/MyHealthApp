@@ -1,0 +1,128 @@
+html {
+    font-size: 62.5%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, #E5E7EB 0%, #F8FAFC 100%);
+}
+
+h1{
+    font-family: Poppins;
+}
+
+/* main{
+    width: 50vw;
+    height: 50vh;
+    border: 2px solid salmon;
+} */
+/* .container {
+
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+
+    width: 55vw;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.info {
+    font-family: Inter;
+    font-weight: 800;
+    font-size: 2rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 0.4rem;
+    display: flex;
+    align-items: center;
+    color: rgba(15, 23, 42, 0.85);
+    background-color: #ffffff;
+
+    width: 100%;
+    min-width: 100px;
+
+    padding-top: 1.2rem;
+    padding-bottom: 1.2rem;
+}
+
+.info span {
+    flex: 1;
+    width: 50%;
+
+}
+
+.result {
+    border: 1px solid rebeccapurple;
+
+
+}
+
+.bmi {
+    border-right: 1px solid #E5E7EB;
+    padding-left: 1.3rem;
+}
+
+.goal {
+    padding-left: 1.3rem;
+}
+
+.row {
+    margin-top: 0.5rem;
+
+    display: flex;
+    flex: 1;
+
+    justify-content: center;
+
+}
+
+.box-container {
+    font-family: Poppins;
+    font-weight: 500;
+    flex: 1;
+
+    border: 1px solid #E5E7EB;
+    border-radius: 0.4rem;
+
+}
+
+.box1 {
+    background-color: #ffffff;
+    font-size: 2rem;
+
+    width: 50%;
+
+}
+
+.box1 p {
+    background-color: rgb(44, 61, 75);
+
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 1rem;
+    color: white;
+}
+
+.box2 {
+    background-color: #ffffff;
+    font-size: 2rem;
+    width: 50%;
+
+}
+
+.box2 p {
+    background-color: green;
+
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 1rem;
+    color: white;
+} */

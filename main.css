@@ -1,0 +1,170 @@
+html {
+    font-size: 62.5%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #E5E7EB 0%, #F8FAFC 100%);
+}
+
+
+.navbar-nav .nav-item {
+   
+    margin-left: 3rem;
+}
+
+
+.nav {
+    /* height: 50px; */
+    font-family: Poppins;
+    background-color: rgba(15, 23, 42, 0.85);
+}
+
+.brand {
+    font-family: Poppins;
+    font-size: 2.1rem;
+    letter-spacing: 0.3px;
+    font-weight: 600;
+    color: white;
+}
+
+.list {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: white;
+}
+
+
+.brand {
+    text-decoration: none;
+    font-size: 2.1rem;
+    letter-spacing: 0.3px;
+    font-weight: 600;
+    color: white;
+    margin-left: 3rem;
+}
+
+/* .nav ul {
+    display: flex;
+    gap: 2rem;
+} */
+
+/* .nav ul li {
+    list-style: none;
+} */
+
+
+.last{
+    margin-right: 3rem;
+}
+
+.list{
+    /* margin-left: 1rem; */
+    /* border: 2px solid red; */
+    font-family: Poppins;
+    font-weight: 400;
+    /* line-height: 1; */
+    font-size: 1.3rem;
+    /* padding: 0.4rem 0.8rem; */
+    text-decoration: none;
+    color: white;
+    /* letter-spacing: 1px; */
+}
+
+/* .nav a:hover {
+    opacity: 1;
+} */
+
+.myButton{
+    background: linear-gradient(180deg, #E5E7EB 0%, #F8FAFC 100%);
+    border: none;
+}
+
+.myButton:hover {
+    opacity: 0.9;
+}
+
+
+main {
+    /* border: 1px solid red; */
+    padding-top: 8rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.intro-card {
+    /* border: 1px solid black; */
+    max-width: 600px;
+    height: 50%;
+    padding: 1.2rem;
+    font-family: Inter;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.intro-card h2 {
+    margin-top: 1.8rem;
+    margin-left: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.intro-card p {
+    /* margin: 1.5rem; */
+    padding: 1.8rem;
+    font-size: 1.4rem;
+    line-height: 1.6;
+    color: #475569;
+}
+
+.intro-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    /* border: 1px solid black; */
+}
+
+.assessment {
+    font-family: Inter;
+    /* color: white; */
+    border: 1px solid #CBD5E1;
+    font-size: 1.5rem;
+    border-radius: 0.8rem;
+    background-color: rgba(15, 23, 42);
+    color: #ffffff;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    padding: 0.5rem 1.6rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+
+
+
+.assessment:hover {
+    background-color: white;
+    border: 1px solid #0f172a;
+    color: #0f172a;
+}
+
+
+
