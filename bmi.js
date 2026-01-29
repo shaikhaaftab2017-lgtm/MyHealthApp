@@ -89,7 +89,7 @@ calculate.addEventListener('click', function () {
     })
     localStorage.setItem('healthInfo', JSON.stringify(userData))
 
-    window.location.href = "../History/history.html"
+    window.location.href = "history.html"
     // let printData = JSON.parse(savedData)
 
 
